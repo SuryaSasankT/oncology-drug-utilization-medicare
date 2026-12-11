@@ -1,0 +1,7 @@
+oncology_medicare:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: medicare.duckdb
+      threads: 2

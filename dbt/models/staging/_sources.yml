@@ -1,0 +1,29 @@
+version: 2
+
+# CSV files in the repository, read in place by DuckDB. Paths are relative to the dbt/ folder, where dbt is run.
+sources:
+  - name: cms
+    description: CMS Medicare Spending by Drug rows used in this analysis (data/raw), downloaded by src/fetch_cms.py.
+    meta:
+      external_location: "read_csv_auto('../data/raw/{name}.csv', all_varchar = true)"
+    tables:
+      - name: partd_spending
+        description: Medicare Part D Spending by Drug, "Overall" manufacturer rows, one row per product per year.
+      - name: partb_spending
+        description: Medicare Part B Spending by Drug, one row per HCPCS code per year.
+
+  - name: reference
+    description: Value sets built for this project (data/reference).
+    tables:
+      - name: product_map
+        description: Maps each brand, generic, or biosimilar product (and HCPCS code for Part B) to a drug family and product type.
+        meta:
+          external_location: "read_csv_auto('../data/reference/product_map.csv', all_varchar = true)"
+      - name: drug_reference_partd
+        description: Part D drug families with cancer group, lineage, and drug class.
+        meta:
+          external_location: "read_csv_auto('../data/reference/drug_reference_partd.csv')"
+      - name: drug_reference_partb
+        description: Part B drug families with cancer group, lineage, and drug class.
+        meta:
+          external_location: "read_csv_auto('../data/reference/drug_reference_partb.csv')"

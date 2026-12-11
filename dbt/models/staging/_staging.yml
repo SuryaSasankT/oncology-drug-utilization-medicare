@@ -1,0 +1,58 @@
+version: 2
+
+models:
+  - name: stg_cms__spending
+    description: Typed product-year rows from both CMS extracts.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [part, hcpcs, brand, generic, year]
+    columns:
+      - name: part
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['D', 'B']
+      - name: year
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [2020, 2021, 2022, 2023, 2024]
+                quote: false
+      - name: spending
+        data_tests: [not_null]
+      - name: claims
+        data_tests: [not_null]
+
+  - name: stg_ref__product_map
+    description: Product to drug family map.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [part, hcpcs, brand]
+    columns:
+      - name: family
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_ref__drug_families')
+                field: family
+      - name: product_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Brand', 'Generic', 'Reference brand', 'Biosimilar', 'Generic and brand combined']
+
+  - name: stg_ref__drug_families
+    description: Drug family value set for Part D and Part B.
+    columns:
+      - name: family
+        data_tests: [unique, not_null]
+      - name: cancer_group
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Blood cancer', 'Solid tumor', 'Supportive care']

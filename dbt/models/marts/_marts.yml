@@ -1,0 +1,58 @@
+version: 2
+
+models:
+  - name: mart_segment_trend
+    description: Spending and claims by segment and benefit per year.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [segment, part, year]
+
+  - name: mart_family_2024
+    description: 2024 snapshot per drug family with spend per claim and 2020-2024 growth rate.
+    columns:
+      - name: family
+        data_tests: [unique, not_null]
+      - name: spend_per_claim_2024
+        data_tests: [not_null]
+
+  - name: mart_product_type_shift
+    description: Brand vs generic or biosimilar share of claims per family and year.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [family, year, product_type]
+
+  - name: mart_btk_class_share
+    description: BTK inhibitor share of class beneficiaries and spending per year.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [family, year]
+
+  - name: mart_generic_price_effect
+    description: Spend per claim by family and year for families with generic or biosimilar entry.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [family, year]
+
+  - name: mart_supportive_care
+    description: Claims and spend per claim for supportive care drugs.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [family, year]
+
+  - name: mart_dashboard_spending
+    description: Tidy product-year table for Tableau or Power BI.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [part, hcpcs, product, generic, year]
+    columns:
+      - name: benefit
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Part D (pharmacy)', 'Part B (clinic)']
