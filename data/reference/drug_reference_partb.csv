@@ -1,0 +1,8 @@
+generic_family,cms_generic_match,benefit,route,group,subgroup,drug_class,example_use,pharmacy_handling
+Rituximab,Rituximab,Part B,Infusion,Blood cancer,Lymphoid,Anti-CD20 antibody,B-cell lymphomas and CLL,Refrigerated; biosimilars available
+Daratumumab,Daratumumab|Daratumumab/Hyaluronidase-Fihj,Part B,Infusion or injection,Blood cancer,Lymphoid,Anti-CD38 antibody,Multiple myeloma,Refrigerated
+Bortezomib,Bortezomib,Part B,Injection,Blood cancer,Lymphoid,Proteasome inhibitor,Multiple myeloma and mantle cell lymphoma,Hazardous drug handling
+Pembrolizumab,Pembrolizumab,Part B,Infusion,Solid tumor,Multiple,PD-1 immunotherapy,Lung melanoma and many solid tumors,Refrigerated
+Nivolumab,Nivolumab,Part B,Infusion,Solid tumor,Multiple,PD-1 immunotherapy,Lung melanoma kidney and other solid tumors,Refrigerated
+Trastuzumab,Trastuzumab,Part B,Infusion,Solid tumor,Breast,HER2 antibody,HER2-positive breast and gastric cancer,Refrigerated; biosimilars available
+Pegfilgrastim,Pegfilgrastim,Part B,Injection,Supportive care,Growth factor,White blood cell growth factor,Preventing infection-causing low white counts after chemotherapy,Refrigerated; biosimilars available

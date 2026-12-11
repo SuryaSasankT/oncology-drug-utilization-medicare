@@ -1,0 +1,20 @@
+generic_family,cms_generic_match,benefit,route,group,subgroup,drug_class,example_use,pharmacy_handling
+Ibrutinib,Ibrutinib,Part D,Oral,Blood cancer,Lymphoid,BTK inhibitor,CLL and other B-cell lymphomas,Specialty; often limited distribution; hazardous drug handling
+Acalabrutinib,Acalabrutinib|Acalabrutinib Maleate,Part D,Oral,Blood cancer,Lymphoid,BTK inhibitor,CLL and mantle cell lymphoma,Specialty; often limited distribution; hazardous drug handling
+Zanubrutinib,Zanubrutinib,Part D,Oral,Blood cancer,Lymphoid,BTK inhibitor,CLL and B-cell lymphomas,Specialty; often limited distribution; hazardous drug handling
+Venetoclax,Venetoclax,Part D,Oral,Blood cancer,Lymphoid,BCL-2 inhibitor,CLL and AML,Specialty; dose ramp-up packs; hazardous drug handling
+Lenalidomide,Lenalidomide,Part D,Oral,Blood cancer,Lymphoid,Immunomodulator,Multiple myeloma and lymphomas,REMS program required to dispense; pregnancy testing rules
+Pomalidomide,Pomalidomide,Part D,Oral,Blood cancer,Lymphoid,Immunomodulator,Multiple myeloma,REMS program required to dispense; pregnancy testing rules
+Imatinib,Imatinib Mesylate,Part D,Oral,Blood cancer,Myeloid,BCR-ABL tyrosine kinase inhibitor,CML and GIST,Generic available; hazardous drug handling
+Dasatinib,Dasatinib,Part D,Oral,Blood cancer,Myeloid,BCR-ABL tyrosine kinase inhibitor,CML,Specialty; hazardous drug handling
+Ruxolitinib,Ruxolitinib Phosphate,Part D,Oral,Blood cancer,Myeloid,JAK inhibitor,Myelofibrosis and polycythemia vera,Specialty; often limited distribution
+Osimertinib,Osimertinib Mesylate,Part D,Oral,Solid tumor,Lung,EGFR inhibitor,EGFR-mutated non-small cell lung cancer,Specialty; often limited distribution; hazardous drug handling
+Palbociclib,Palbociclib,Part D,Oral,Solid tumor,Breast,CDK4/6 inhibitor,HR-positive metastatic breast cancer,Specialty; hazardous drug handling
+Abemaciclib,Abemaciclib,Part D,Oral,Solid tumor,Breast,CDK4/6 inhibitor,HR-positive breast cancer,Specialty; hazardous drug handling
+Enzalutamide,Enzalutamide,Part D,Oral,Solid tumor,Prostate,Androgen receptor inhibitor,Prostate cancer,Specialty; hazardous drug handling
+Abiraterone,Abiraterone Acetate,Part D,Oral,Solid tumor,Prostate,Androgen synthesis inhibitor,Prostate cancer,Generic available; hazardous drug handling
+Letrozole,Letrozole,Part D,Oral,Solid tumor,Breast,Aromatase inhibitor,HR-positive breast cancer,Low-cost generic; routine retail stock
+Apixaban,Apixaban,Part D,Oral,Supportive care,Anticoagulant,Factor Xa inhibitor,Cancer-associated blood clots and other clotting conditions,Routine retail stock; high volume
+Rivaroxaban,Rivaroxaban,Part D,Oral,Supportive care,Anticoagulant,Factor Xa inhibitor,Cancer-associated blood clots and other clotting conditions,Routine retail stock; high volume
+Enoxaparin,Enoxaparin Sodium,Part D,Injection,Supportive care,Anticoagulant,Low molecular weight heparin,Cancer-associated blood clots,Prefilled syringes; patient injection teaching
+Ondansetron,Ondansetron HCl|Ondansetron,Part D,Oral,Supportive care,Anti-nausea,5-HT3 antagonist,Chemotherapy-induced nausea and vomiting,Low-cost generic; routine retail stock

@@ -1,0 +1,53 @@
+part,hcpcs,brand,family,product_type
+D,,Abiraterone Acetate,Abiraterone,Generic
+D,,Brukinsa,Zanubrutinib,Brand
+D,,Calquence,Acalabrutinib,Brand
+D,,Dasatinib,Dasatinib,Generic
+D,,Eliquis,Apixaban,Brand
+D,,Enoxaparin Sodium,Enoxaparin,Generic
+D,,Femara,Letrozole,Brand
+D,,Gleevec,Imatinib,Brand
+D,,Ibrance,Palbociclib,Brand
+D,,Imatinib Mesylate,Imatinib,Generic
+D,,Imbruvica,Ibrutinib,Brand
+D,,Jakafi,Ruxolitinib,Brand
+D,,Lenalidomide,Lenalidomide,Generic
+D,,Letrozole,Letrozole,Generic
+D,,Lovenox,Enoxaparin,Brand
+D,,Ondansetron HCl,Ondansetron,Generic
+D,,Ondansetron ODT,Ondansetron,Generic
+D,,Pomalyst,Pomalidomide,Brand
+D,,Revlimid,Lenalidomide,Brand
+D,,Sprycel,Dasatinib,Brand
+D,,Tagrisso,Osimertinib,Brand
+D,,Venclexta,Venetoclax,Brand
+D,,Venclexta Starting Pack,Venetoclax,Brand
+D,,Verzenio,Abemaciclib,Brand
+D,,Xarelto,Rivaroxaban,Brand
+D,,Xtandi,Enzalutamide,Brand
+D,,Yonsa,Abiraterone,Brand
+D,,Zytiga,Abiraterone,Brand
+B,J9311,Rituxan Hycela,Rituximab,Reference brand
+B,J9312,Rituxan,Rituximab,Reference brand
+B,Q5115,Truxima,Rituximab,Biosimilar
+B,Q5119,Ruxience,Rituximab,Biosimilar
+B,Q5123,Riabni,Rituximab,Biosimilar
+B,J9271,Keytruda,Pembrolizumab,Reference brand
+B,J9144,Darzalex Faspro,Daratumumab,Reference brand
+B,J9145,Darzalex,Daratumumab,Reference brand
+B,J9299,Opdivo,Nivolumab,Reference brand
+B,J9041,Bortezomib (J9041),Bortezomib,Generic and brand combined
+B,J9049,Bortezomib (J9049),Bortezomib,Generic and brand combined
+B,J9355,Herceptin,Trastuzumab,Reference brand
+B,J9356,Herceptin Hylecta,Trastuzumab,Reference brand
+B,Q5112,Ontruzant,Trastuzumab,Biosimilar
+B,Q5113,Herzuma,Trastuzumab,Biosimilar
+B,Q5114,Ogivri,Trastuzumab,Biosimilar
+B,Q5116,Trazimera,Trastuzumab,Biosimilar
+B,Q5117,Kanjinti,Trastuzumab,Biosimilar
+B,J2506,Neulasta,Pegfilgrastim,Reference brand
+B,Q5108,Fulphila,Pegfilgrastim,Biosimilar
+B,Q5111,Udenyca,Pegfilgrastim,Biosimilar
+B,Q5122,Nyvepria,Pegfilgrastim,Biosimilar
+B,Q5127,Stimufend,Pegfilgrastim,Biosimilar
+B,Q5130,Fylnetra,Pegfilgrastim,Biosimilar

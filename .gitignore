@@ -1,0 +1,5 @@
+outputs/charts/
+outputs/report.html
+outputs/*.duckdb
+__pycache__/
+*.pyc
