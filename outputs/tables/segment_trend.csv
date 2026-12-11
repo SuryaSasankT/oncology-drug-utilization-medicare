@@ -1,0 +1,39 @@
+segment,part,year,spending,claims
+Blood cancer: Lymphoid,B,2020,2875861635.3699994,609302.0
+Blood cancer: Lymphoid,B,2021,3256054103.4500003,656422.0
+Blood cancer: Lymphoid,B,2022,3302932279.9799995,642147.0
+Blood cancer: Lymphoid,B,2023,3220700034.9799995,668131.0
+Blood cancer: Lymphoid,B,2024,3479550546.32,688662.0
+Blood cancer: Lymphoid,D,2020,10706260862.77,734175.0
+Blood cancer: Lymphoid,D,2021,12197261181.009998,801517.0
+Blood cancer: Lymphoid,D,2022,13245384515.169998,839553.0
+Blood cancer: Lymphoid,D,2023,12596172670.31,815519.0
+Blood cancer: Lymphoid,D,2024,15619713756.529999,1048437.0
+Blood cancer: Myeloid,D,2020,2126927619.04,236388.0
+Blood cancer: Myeloid,D,2021,2292626601.22,250972.0
+Blood cancer: Myeloid,D,2022,2606882320.15,275701.0
+Blood cancer: Myeloid,D,2023,2735164288.9800005,276673.0
+Blood cancer: Myeloid,D,2024,2870687374.34,304669.0
+Solid tumor,B,2020,5781812604.37,698848.0
+Solid tumor,B,2021,6068248853.07,709617.0
+Solid tumor,B,2022,7189789534.98,741917.0
+Solid tumor,B,2023,7632189748.360001,756334.0
+Solid tumor,B,2024,8197923587.030001,771340.0
+Solid tumor,D,2020,5929506059.52,1307219.0
+Solid tumor,D,2021,6296465866.85,1376575.0
+Solid tumor,D,2022,6725403406.500001,1428681.0
+Solid tumor,D,2023,7563387014.829998,1563926.0
+Solid tumor,D,2024,8870581050.07,1810146.0
+Supportive care: Anti-nausea,D,2020,112827600.13,5693884.0
+Supportive care: Anti-nausea,D,2021,112180135.1,6228148.0
+Supportive care: Anti-nausea,D,2022,145455624.01999998,6966161.0
+Supportive care: Anti-nausea,D,2023,127545480.74000001,8071149.0
+Supportive care: Anti-nausea,D,2024,141815896.12,9110105.0
+Supportive care: Anticoagulant,D,2020,14757692281.46,21858625.0
+Supportive care: Anticoagulant,D,2021,17905506047.6,24039168.0
+Supportive care: Anticoagulant,D,2022,21091798281.860004,26050601.0
+Supportive care: Anticoagulant,D,2023,24678572555.5,28382329.0
+Supportive care: Anticoagulant,D,2024,27087241694.600002,31255477.0
+Supportive care: Growth factor,B,2022,548837033.1899999,269253.0
+Supportive care: Growth factor,B,2023,375318847.28999996,268162.0
+Supportive care: Growth factor,B,2024,380311975.28,267432.0

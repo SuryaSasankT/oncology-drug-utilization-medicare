@@ -1,0 +1,24 @@
+family,segment,year,claims,spending,spend_per_claim
+Apixaban,Supportive care: Anticoagulant,2020,14847081.0,9936069813.8,669.2271574324946
+Apixaban,Supportive care: Anticoagulant,2021,17015798.0,12575145852.0,739.0276877993027
+Apixaban,Supportive care: Anticoagulant,2022,18973041.0,15219812294.0,802.180962661705
+Apixaban,Supportive care: Anticoagulant,2023,21195452.0,18273451967.0,862.1402349428547
+Apixaban,Supportive care: Anticoagulant,2024,24061332.0,20774929225.0,863.4155924950455
+Enoxaparin,Supportive care: Anticoagulant,2020,519614.0,120307662.66,231.5327582782604
+Enoxaparin,Supportive care: Anticoagulant,2021,565087.0,104812423.69999999,185.4801538524156
+Enoxaparin,Supportive care: Anticoagulant,2022,552776.0,99303439.96,179.64499175072723
+Enoxaparin,Supportive care: Anticoagulant,2023,532715.0,95873765.9,179.97196606065157
+Enoxaparin,Supportive care: Anticoagulant,2024,533899.0,80080629.89999999,149.99209569600242
+Ondansetron,Supportive care: Anti-nausea,2020,5693884.0,112827600.13,19.815577579381664
+Ondansetron,Supportive care: Anti-nausea,2021,6228148.0,112180135.1,18.0117966207611
+Ondansetron,Supportive care: Anti-nausea,2022,6966161.0,145455624.01999998,20.880313277284287
+Ondansetron,Supportive care: Anti-nausea,2023,8071149.0,127545480.74000001,15.802642317717094
+Ondansetron,Supportive care: Anti-nausea,2024,9110105.0,141815896.12,15.566878331259629
+Pegfilgrastim,Supportive care: Growth factor,2022,269253.0,548837033.1899999,2038.3692407884032
+Pegfilgrastim,Supportive care: Growth factor,2023,268162.0,375318847.28999996,1399.5974347222946
+Pegfilgrastim,Supportive care: Growth factor,2024,267432.0,380311975.28,1422.0885132669239
+Rivaroxaban,Supportive care: Anticoagulant,2020,6491930.0,4701314805.0,724.1782959766972
+Rivaroxaban,Supportive care: Anticoagulant,2021,6458283.0,5225547771.9,809.1233803009251
+Rivaroxaban,Supportive care: Anticoagulant,2022,6524784.0,5772682547.9,884.7315938581261
+Rivaroxaban,Supportive care: Anticoagulant,2023,6654162.0,6309246822.6,948.1654974134985
+Rivaroxaban,Supportive care: Anticoagulant,2024,6660246.0,6232231839.7,935.7359832804974
