@@ -1,0 +1,239 @@
+year,part,benefit,route,cancer_group,segment,subgroup,drug_class,family,product_type,brand_status,product,generic,hcpcs,spending,claims,beneficiaries
+2020,B,Part B (clinic),Injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Proteasome inhibitor,Bortezomib,Generic and brand combined,Combined (one billing code),Bortezomib (J9041),Bortezomib,J9041,381250143.0,241147.0,18055.0
+2020,B,Part B (clinic),Infusion or injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD38 antibody,Daratumumab,Reference brand,Brand or reference,Darzalex,Daratumumab,J9145,837409111.1,124494.0,12779.0
+2020,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Multiple,PD-1 immunotherapy,Nivolumab,Reference brand,Brand or reference,Opdivo,Nivolumab,J9299,1586651124.0,175305.0,25355.0
+2020,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Multiple,PD-1 immunotherapy,Pembrolizumab,Reference brand,Brand or reference,Keytruda,Pembrolizumab,J9271,3501098225.0,355708.0,58703.0
+2020,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Reference brand,Brand or reference,Rituxan,Rituximab,J9312,1295906200.0,180723.0,56480.0
+2020,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Reference brand,Brand or reference,Rituxan Hycela,Rituximab/Hyaluronidase,J9311,97461480.72,16321.0,4336.0
+2020,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Biosimilar,Generic or biosimilar,Ruxience,Rituximab-Pvvr,Q5119,78149514.75,14478.0,5552.0
+2020,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Biosimilar,Generic or biosimilar,Truxima,Rituximab-Abbs,Q5115,185685185.8,32139.0,9944.0
+2020,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Reference brand,Brand or reference,Herceptin,Trastuzumab,J9355,461739444.5,103691.0,13208.0
+2020,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Reference brand,Brand or reference,Herceptin Hylecta,Trastuzumab-Hyaluronidase-Oysk,J9356,12683674.32,2767.0,396.0
+2020,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Herzuma,Trastuzumab-Pkrb,Q5113,2536974.73,604.0,156.0
+2020,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Kanjinti,Trastuzumab-Anns,Q5117,176494796.5,49982.0,6950.0
+2020,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Ogivri,Trastuzumab-Dkst,Q5114,28856143.52,7515.0,1298.0
+2020,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Ontruzant,Trastuzumab-Dttb,Q5112,552290.37,149.0,54.0
+2020,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Trazimera,Trastuzumab-Qyyp,Q5116,11199931.43,3127.0,775.0
+2020,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,CDK4/6 inhibitor,Abemaciclib,Brand,Brand or reference,Verzenio,Abemaciclib,,286188072.97,22862.0,4118.0
+2020,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen synthesis inhibitor,Abiraterone,Generic,Generic or biosimilar,Abiraterone Acetate,Abiraterone Acetate,,386242219.02,120979.0,23638.0
+2020,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen synthesis inhibitor,Abiraterone,Brand,Brand or reference,Yonsa,Abiraterone Acetate Submicronized,,15672149.23,1628.0,281.0
+2020,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen synthesis inhibitor,Abiraterone,Brand,Brand or reference,Zytiga,Abiraterone Acetate,,347156246.34,32446.0,5877.0
+2020,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Acalabrutinib,Brand,Brand or reference,Calquence,Acalabrutinib,,349971872.56,25665.0,4689.0
+2020,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Factor Xa inhibitor,Apixaban,Brand,Brand or reference,Eliquis,Apixaban,,9936069813.8,14847081.0,2641941.0
+2020,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Dasatinib,Brand,Brand or reference,Sprycel,Dasatinib,,418689356.43,35696.0,4667.0
+2020,D,Part D (pharmacy),Injection,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Low molecular weight heparin,Enoxaparin,Generic,Generic or biosimilar,Enoxaparin Sodium,Enoxaparin Sodium,,116808172.3,517074.0,320154.0
+2020,D,Part D (pharmacy),Injection,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Low molecular weight heparin,Enoxaparin,Brand,Brand or reference,Lovenox,Enoxaparin Sodium,,3499490.36,2540.0,1232.0
+2020,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen receptor inhibitor,Enzalutamide,Brand,Brand or reference,Xtandi,Enzalutamide,,1968567948.0,167667.0,26490.0
+2020,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Ibrutinib,Brand,Brand or reference,Imbruvica,Ibrutinib,,2962909303.6,232858.0,26847.0
+2020,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Imatinib,Brand,Brand or reference,Gleevec,Imatinib Mesylate,,136345219.7,12903.0,1615.0
+2020,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Imatinib,Generic,Generic or biosimilar,Imatinib Mesylate,Imatinib Mesylate,,275218520.81,92766.0,13239.0
+2020,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Immunomodulator,Lenalidomide,Brand,Brand or reference,Revlimid,Lenalidomide,,5356050274.6,329864.0,43747.0
+2020,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,Aromatase inhibitor,Letrozole,Brand,Brand or reference,Femara,Letrozole,,2352001.01,2119.0,405.0
+2020,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,Aromatase inhibitor,Letrozole,Generic,Generic or biosimilar,Letrozole,Letrozole,,20911062.68,744624.0,168860.0
+2020,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anti-nausea,Anti-nausea,5-HT3 antagonist,Ondansetron,Generic,Generic or biosimilar,Ondansetron HCl,Ondansetron HCl,,62211569.96,3294428.0,1684918.0
+2020,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anti-nausea,Anti-nausea,5-HT3 antagonist,Ondansetron,Generic,Generic or biosimilar,Ondansetron ODT,Ondansetron,,50616030.17,2399456.0,1439482.0
+2020,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Lung,EGFR inhibitor,Osimertinib,Brand,Brand or reference,Tagrisso,Osimertinib Mesylate,,793479171.97,49761.0,7016.0
+2020,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,CDK4/6 inhibitor,Palbociclib,Brand,Brand or reference,Ibrance,Palbociclib,,2108937188.3,165133.0,21394.0
+2020,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Immunomodulator,Pomalidomide,Brand,Brand or reference,Pomalyst,Pomalidomide,,1453860766.6,79081.0,12067.0
+2020,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Factor Xa inhibitor,Rivaroxaban,Brand,Brand or reference,Xarelto,Rivaroxaban,,4701314805.0,6491930.0,1184718.0
+2020,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,JAK inhibitor,Ruxolitinib,Brand,Brand or reference,Jakafi,Ruxolitinib Phosphate,,1296674522.1,95023.0,11361.0
+2020,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BCL-2 inhibitor,Venetoclax,Brand,Brand or reference,Venclexta,Venetoclax,,562138427.02,62465.0,13283.0
+2020,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BCL-2 inhibitor,Venetoclax,Brand,Brand or reference,Venclexta Starting Pack,Venetoclax,,8821411.5,3252.0,3227.0
+2020,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Zanubrutinib,Brand,Brand or reference,Brukinsa,Zanubrutinib,,12508806.89,990.0,249.0
+2021,B,Part B (clinic),Injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Proteasome inhibitor,Bortezomib,Generic and brand combined,Combined (one billing code),Bortezomib (J9041),Bortezomib,J9041,362797565.8,232184.0,17267.0
+2021,B,Part B (clinic),Infusion or injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD38 antibody,Daratumumab,Reference brand,Brand or reference,Darzalex,Daratumumab,J9145,478628176.1,70318.0,8083.0
+2021,B,Part B (clinic),Infusion or injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD38 antibody,Daratumumab,Reference brand,Brand or reference,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,J9144,1046702030.0,121256.0,12490.0
+2021,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Multiple,PD-1 immunotherapy,Nivolumab,Reference brand,Brand or reference,Opdivo,Nivolumab,J9299,1573611853.0,173365.0,25426.0
+2021,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Multiple,PD-1 immunotherapy,Pembrolizumab,Reference brand,Brand or reference,Keytruda,Pembrolizumab,J9271,3966530837.0,373954.0,62830.0
+2021,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Biosimilar,Generic or biosimilar,Riabni,Rituximab-Arrx,Q5123,11960083.07,2226.0,782.0
+2021,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Reference brand,Brand or reference,Rituxan,Rituximab,J9312,765560205.6,110130.0,36383.0
+2021,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Reference brand,Brand or reference,Rituxan Hycela,Rituximab/Hyaluronidase,J9311,68338781.28,13051.0,3580.0
+2021,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Biosimilar,Generic or biosimilar,Ruxience,Rituximab-Pvvr,Q5119,288501210.7,61221.0,16546.0
+2021,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Biosimilar,Generic or biosimilar,Truxima,Rituximab-Abbs,Q5115,233566050.9,46036.0,13932.0
+2021,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Reference brand,Brand or reference,Herceptin,Trastuzumab,J9355,223709770.9,56471.0,6944.0
+2021,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Reference brand,Brand or reference,Herceptin Hylecta,Trastuzumab-Hyaluronidase-Oysk,J9356,19235277.84,4417.0,597.0
+2021,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Herzuma,Trastuzumab-Pkrb,Q5113,7706641.68,2232.0,329.0
+2021,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Kanjinti,Trastuzumab-Anns,Q5117,159309828.7,58327.0,7550.0
+2021,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Ogivri,Trastuzumab-Dkst,Q5114,46807920.04,15700.0,2257.0
+2021,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Ontruzant,Trastuzumab-Dttb,Q5112,11340522.38,3825.0,531.0
+2021,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Trazimera,Trastuzumab-Qyyp,Q5116,59996201.53,21326.0,2993.0
+2021,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,CDK4/6 inhibitor,Abemaciclib,Brand,Brand or reference,Verzenio,Abemaciclib,,324570465.28,24509.0,4406.0
+2021,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen synthesis inhibitor,Abiraterone,Generic,Generic or biosimilar,Abiraterone Acetate,Abiraterone Acetate,,588337129.88,194728.0,30513.0
+2021,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen synthesis inhibitor,Abiraterone,Brand,Brand or reference,Yonsa,Abiraterone Acetate Submicronized,,14971580.9,1534.0,261.0
+2021,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen synthesis inhibitor,Abiraterone,Brand,Brand or reference,Zytiga,Abiraterone Acetate,,127825785.81,12303.0,2329.0
+2021,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Acalabrutinib,Brand,Brand or reference,Calquence,Acalabrutinib,,774700145.32,56756.0,9046.0
+2021,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Factor Xa inhibitor,Apixaban,Brand,Brand or reference,Eliquis,Apixaban,,12575145852.0,17015798.0,3125087.0
+2021,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Dasatinib,Brand,Brand or reference,Sprycel,Dasatinib,,450220327.97,36770.0,5023.0
+2021,D,Part D (pharmacy),Injection,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Low molecular weight heparin,Enoxaparin,Generic,Generic or biosimilar,Enoxaparin Sodium,Enoxaparin Sodium,,101964137.35,563663.0,311872.0
+2021,D,Part D (pharmacy),Injection,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Low molecular weight heparin,Enoxaparin,Brand,Brand or reference,Lovenox,Enoxaparin Sodium,,2848286.35,1424.0,613.0
+2021,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen receptor inhibitor,Enzalutamide,Brand,Brand or reference,Xtandi,Enzalutamide,,2411262129.8,198288.0,30007.0
+2021,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Ibrutinib,Brand,Brand or reference,Imbruvica,Ibrutinib,,3150225809.6,230990.0,26044.0
+2021,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Imatinib,Brand,Brand or reference,Gleevec,Imatinib Mesylate,,106443452.15,10024.0,1300.0
+2021,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Imatinib,Generic,Generic or biosimilar,Imatinib Mesylate,Imatinib Mesylate,,244799300.0,101428.0,14205.0
+2021,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Immunomodulator,Lenalidomide,Brand,Brand or reference,Revlimid,Lenalidomide,,5893547689.0,344297.0,45601.0
+2021,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,Aromatase inhibitor,Letrozole,Brand,Brand or reference,Femara,Letrozole,,1950059.32,1619.0,316.0
+2021,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,Aromatase inhibitor,Letrozole,Generic,Generic or biosimilar,Letrozole,Letrozole,,22866614.06,747078.0,179561.0
+2021,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anti-nausea,Anti-nausea,5-HT3 antagonist,Ondansetron,Generic,Generic or biosimilar,Ondansetron HCl,Ondansetron HCl,,58108797.0,3453028.0,1794653.0
+2021,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anti-nausea,Anti-nausea,5-HT3 antagonist,Ondansetron,Generic,Generic or biosimilar,Ondansetron ODT,Ondansetron,,54071338.1,2775120.0,1669113.0
+2021,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Lung,EGFR inhibitor,Osimertinib,Brand,Brand or reference,Tagrisso,Osimertinib Mesylate,,913265969.7,56038.0,7780.0
+2021,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,CDK4/6 inhibitor,Palbociclib,Brand,Brand or reference,Ibrance,Palbociclib,,1891416132.1,140478.0,18781.0
+2021,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Immunomodulator,Pomalidomide,Brand,Brand or reference,Pomalyst,Pomalidomide,,1595079244.8,82854.0,12596.0
+2021,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Factor Xa inhibitor,Rivaroxaban,Brand,Brand or reference,Xarelto,Rivaroxaban,,5225547771.9,6458283.0,1258010.0
+2021,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,JAK inhibitor,Ruxolitinib,Brand,Brand or reference,Jakafi,Ruxolitinib Phosphate,,1491163521.1,102750.0,12664.0
+2021,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BCL-2 inhibitor,Venetoclax,Brand,Brand or reference,Venclexta,Venetoclax,,690959199.31,76573.0,15965.0
+2021,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BCL-2 inhibitor,Venetoclax,Brand,Brand or reference,Venclexta Starting Pack,Venetoclax,,10174088.04,3570.0,3537.0
+2021,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Zanubrutinib,Brand,Brand or reference,Brukinsa,Zanubrutinib,,82575004.94,6477.0,1567.0
+2022,B,Part B (clinic),Injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Proteasome inhibitor,Bortezomib,Generic and brand combined,Combined (one billing code),Bortezomib (J9041),Bortezomib,J9041,306458971.9,204399.0,15807.0
+2022,B,Part B (clinic),Infusion or injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD38 antibody,Daratumumab,Reference brand,Brand or reference,Darzalex,Daratumumab,J9145,318319113.2,43743.0,4961.0
+2022,B,Part B (clinic),Infusion or injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD38 antibody,Daratumumab,Reference brand,Brand or reference,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,J9144,1576370371.0,182181.0,17976.0
+2022,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Multiple,PD-1 immunotherapy,Nivolumab,Reference brand,Brand or reference,Opdivo,Nivolumab,J9299,1849938540.0,181918.0,26957.0
+2022,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Biosimilar,Generic or biosimilar,Fulphila,Pegfilgrastim-Jmdb,Q5108,66298444.38,31263.0,9550.0
+2022,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Reference brand,Brand or reference,Neulasta,Pegfilgrastim,J2506,341605921.4,177805.0,49256.0
+2022,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Biosimilar,Generic or biosimilar,Nyvepria,Pegfilgrastim-Apgf,Q5122,52314801.35,20652.0,5854.0
+2022,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Biosimilar,Generic or biosimilar,Udenyca,Pegfilgrastim-Cbqv,Q5111,88617866.06,39533.0,11446.0
+2022,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Multiple,PD-1 immunotherapy,Pembrolizumab,Reference brand,Brand or reference,Keytruda,Pembrolizumab,J9271,4935971049.0,407389.0,67022.0
+2022,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Biosimilar,Generic or biosimilar,Riabni,Rituximab-Arrx,Q5123,28084382.74,6988.0,1949.0
+2022,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Reference brand,Brand or reference,Rituxan,Rituximab,J9312,579169245.2,80946.0,27486.0
+2022,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Reference brand,Brand or reference,Rituxan Hycela,Rituximab/Hyaluronidase,J9311,57526961.24,10743.0,2911.0
+2022,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Biosimilar,Generic or biosimilar,Ruxience,Rituximab-Pvvr,Q5119,241495185.5,67269.0,18701.0
+2022,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Biosimilar,Generic or biosimilar,Truxima,Rituximab-Abbs,Q5115,195508049.2,45878.0,14493.0
+2022,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Reference brand,Brand or reference,Herceptin,Trastuzumab,J9355,155340135.0,37518.0,4520.0
+2022,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Reference brand,Brand or reference,Herceptin Hylecta,Trastuzumab-Hyaluronidase-Oysk,J9356,23611908.47,5494.0,701.0
+2022,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Herzuma,Trastuzumab-Pkrb,Q5113,6903289.31,2913.0,438.0
+2022,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Kanjinti,Trastuzumab-Anns,Q5117,84560974.15,47827.0,6162.0
+2022,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Ogivri,Trastuzumab-Dkst,Q5114,37635757.49,16239.0,2431.0
+2022,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Ontruzant,Trastuzumab-Dttb,Q5112,31856450.36,11553.0,1697.0
+2022,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Trazimera,Trastuzumab-Qyyp,Q5116,63971431.2,31066.0,4199.0
+2022,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,CDK4/6 inhibitor,Abemaciclib,Brand,Brand or reference,Verzenio,Abemaciclib,,474171738.47,33805.0,6042.0
+2022,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen synthesis inhibitor,Abiraterone,Generic,Generic or biosimilar,Abiraterone Acetate,Abiraterone Acetate,,692565715.79,226968.0,35733.0
+2022,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen synthesis inhibitor,Abiraterone,Brand,Brand or reference,Yonsa,Abiraterone Acetate Submicronized,,13940088.27,1425.0,229.0
+2022,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen synthesis inhibitor,Abiraterone,Brand,Brand or reference,Zytiga,Abiraterone Acetate,,54212440.84,5190.0,908.0
+2022,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Acalabrutinib,Brand,Brand or reference,Calquence,Acalabrutinib Maleate,,164376683.03,11685.0,5519.0
+2022,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Acalabrutinib,Brand,Brand or reference,Calquence,Acalabrutinib,,1028537751.7,73929.0,11181.0
+2022,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Factor Xa inhibitor,Apixaban,Brand,Brand or reference,Eliquis,Apixaban,,15219812294.0,18973041.0,3505142.0
+2022,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Dasatinib,Brand,Brand or reference,Sprycel,Dasatinib,,500484016.33,39203.0,5182.0
+2022,D,Part D (pharmacy),Injection,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Low molecular weight heparin,Enoxaparin,Generic,Generic or biosimilar,Enoxaparin Sodium,Enoxaparin Sodium,,97507713.74,551558.0,298449.0
+2022,D,Part D (pharmacy),Injection,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Low molecular weight heparin,Enoxaparin,Brand,Brand or reference,Lovenox,Enoxaparin Sodium,,1795726.22,1218.0,516.0
+2022,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen receptor inhibitor,Enzalutamide,Brand,Brand or reference,Xtandi,Enzalutamide,,2436795702.7,189085.0,27803.0
+2022,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Ibrutinib,Brand,Brand or reference,Imbruvica,Ibrutinib,,2853910970.4,195679.0,22202.0
+2022,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Imatinib,Brand,Brand or reference,Gleevec,Imatinib Mesylate,,90816699.26,8524.0,1011.0
+2022,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Imatinib,Generic,Generic or biosimilar,Imatinib Mesylate,Imatinib Mesylate,,259177235.46,116862.0,14653.0
+2022,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Immunomodulator,Lenalidomide,Generic,Generic or biosimilar,Lenalidomide,Lenalidomide,,448432398.81,32312.0,9848.0
+2022,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Immunomodulator,Lenalidomide,Brand,Brand or reference,Revlimid,Lenalidomide,,5935051092.4,329329.0,45557.0
+2022,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,Aromatase inhibitor,Letrozole,Brand,Brand or reference,Femara,Letrozole,,1556773.47,1236.0,261.0
+2022,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,Aromatase inhibitor,Letrozole,Generic,Generic or biosimilar,Letrozole,Letrozole,,22556627.16,771460.0,189074.0
+2022,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anti-nausea,Anti-nausea,5-HT3 antagonist,Ondansetron,Generic,Generic or biosimilar,Ondansetron HCl,Ondansetron HCl,,69057529.7,3559891.0,1880106.0
+2022,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anti-nausea,Anti-nausea,5-HT3 antagonist,Ondansetron,Generic,Generic or biosimilar,Ondansetron ODT,Ondansetron,,76398094.32,3406270.0,2072108.0
+2022,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Lung,EGFR inhibitor,Osimertinib,Brand,Brand or reference,Tagrisso,Osimertinib Mesylate,,1081280466.1,64678.0,8629.0
+2022,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,CDK4/6 inhibitor,Palbociclib,Brand,Brand or reference,Ibrance,Palbociclib,,1948323853.7,134834.0,17497.0
+2022,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Immunomodulator,Pomalidomide,Brand,Brand or reference,Pomalyst,Pomalidomide,,1743892720.4,86195.0,12682.0
+2022,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Factor Xa inhibitor,Rivaroxaban,Brand,Brand or reference,Xarelto,Rivaroxaban,,5772682547.9,6524784.0,1311333.0
+2022,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,JAK inhibitor,Ruxolitinib,Brand,Brand or reference,Jakafi,Ruxolitinib Phosphate,,1756404369.1,111112.0,13486.0
+2022,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BCL-2 inhibitor,Venetoclax,Brand,Brand or reference,Venclexta,Venetoclax,,757567013.05,83510.0,17540.0
+2022,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BCL-2 inhibitor,Venetoclax,Brand,Brand or reference,Venclexta Starting Pack,Venetoclax,,10293272.69,3397.0,3368.0
+2022,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Zanubrutinib,Brand,Brand or reference,Brukinsa,Zanubrutinib,,303322612.69,23517.0,3891.0
+2023,B,Part B (clinic),Injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Proteasome inhibitor,Bortezomib,Generic and brand combined,Combined (one billing code),Bortezomib (J9041),Bortezomib,J9041,38841665.98,202471.0,15707.0
+2023,B,Part B (clinic),Injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Proteasome inhibitor,Bortezomib,Generic and brand combined,Combined (one billing code),Bortezomib (J9049),Bortezomib,J9049,610638.79,4321.0,539.0
+2023,B,Part B (clinic),Infusion or injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD38 antibody,Daratumumab,Reference brand,Brand or reference,Darzalex,Daratumumab,J9145,221722229.3,29150.0,3293.0
+2023,B,Part B (clinic),Infusion or injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD38 antibody,Daratumumab,Reference brand,Brand or reference,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,J9144,2075948084.0,228937.0,22480.0
+2023,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Multiple,PD-1 immunotherapy,Nivolumab,Reference brand,Brand or reference,Opdivo,Nivolumab,J9299,1910233910.0,181559.0,27383.0
+2023,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Biosimilar,Generic or biosimilar,Fulphila,Pegfilgrastim-Jmdb,Q5108,65795869.48,44580.0,13386.0
+2023,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Biosimilar,Generic or biosimilar,Fylnetra,Pegfilgrastim-Pbbk,Q5130,2346354.48,899.0,433.0
+2023,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Reference brand,Brand or reference,Neulasta,Pegfilgrastim,J2506,196458289.0,156950.0,43892.0
+2023,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Biosimilar,Generic or biosimilar,Nyvepria,Pegfilgrastim-Apgf,Q5122,33412195.6,24089.0,6804.0
+2023,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Biosimilar,Generic or biosimilar,Stimufend,Pegfilgrastim-Fpgk,Q5127,10023908.39,2393.0,889.0
+2023,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Biosimilar,Generic or biosimilar,Udenyca,Pegfilgrastim-Cbqv,Q5111,67282230.34,39251.0,11897.0
+2023,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Multiple,PD-1 immunotherapy,Pembrolizumab,Reference brand,Brand or reference,Keytruda,Pembrolizumab,J9271,5433584763.0,431397.0,71411.0
+2023,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Biosimilar,Generic or biosimilar,Riabni,Rituximab-Arrx,Q5123,42878561.61,12878.0,4234.0
+2023,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Reference brand,Brand or reference,Rituxan,Rituximab,J9312,483730046.5,70219.0,23994.0
+2023,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Reference brand,Brand or reference,Rituxan Hycela,Rituximab/Hyaluronidase,J9311,49559522.1,9421.0,2643.0
+2023,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Biosimilar,Generic or biosimilar,Ruxience,Rituximab-Pvvr,Q5119,132776021.5,61325.0,18106.0
+2023,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Biosimilar,Generic or biosimilar,Truxima,Rituximab-Abbs,Q5115,174633265.2,49409.0,15747.0
+2023,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Reference brand,Brand or reference,Herceptin,Trastuzumab,J9355,108679973.3,27795.0,3376.0
+2023,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Reference brand,Brand or reference,Herceptin Hylecta,Trastuzumab-Hyaluronidase-Oysk,J9356,23286409.13,5806.0,743.0
+2023,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Herzuma,Trastuzumab-Pkrb,Q5113,4533609.22,3224.0,473.0
+2023,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Kanjinti,Trastuzumab-Anns,Q5117,39011484.34,32436.0,4538.0
+2023,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Ogivri,Trastuzumab-Dkst,Q5114,38003212.92,19968.0,2940.0
+2023,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Ontruzant,Trastuzumab-Dttb,Q5112,35649012.17,17352.0,2405.0
+2023,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Trazimera,Trastuzumab-Qyyp,Q5116,39207374.28,36797.0,4877.0
+2023,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,CDK4/6 inhibitor,Abemaciclib,Brand,Brand or reference,Verzenio,Abemaciclib,,756850867.48,50481.0,8217.0
+2023,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen synthesis inhibitor,Abiraterone,Generic,Generic or biosimilar,Abiraterone Acetate,Abiraterone Acetate,,876989041.04,315500.0,45661.0
+2023,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen synthesis inhibitor,Abiraterone,Brand,Brand or reference,Yonsa,Abiraterone Acetate Submicronized,,14025107.49,1344.0,228.0
+2023,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen synthesis inhibitor,Abiraterone,Brand,Brand or reference,Zytiga,Abiraterone Acetate,,33242471.65,3147.0,562.0
+2023,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Acalabrutinib,Brand,Brand or reference,Calquence,Acalabrutinib Maleate,,1286819830.1,89978.0,12390.0
+2023,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Acalabrutinib,Brand,Brand or reference,Calquence,Acalabrutinib,,59763179.81,4265.0,2590.0
+2023,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Factor Xa inhibitor,Apixaban,Brand,Brand or reference,Eliquis,Apixaban,,18273451967.0,21195452.0,3927848.0
+2023,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Dasatinib,Brand,Brand or reference,Sprycel,Dasatinib,,510233994.6,37783.0,5120.0
+2023,D,Part D (pharmacy),Injection,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Low molecular weight heparin,Enoxaparin,Generic,Generic or biosimilar,Enoxaparin Sodium,Enoxaparin Sodium,,95197775.65,531738.0,286115.0
+2023,D,Part D (pharmacy),Injection,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Low molecular weight heparin,Enoxaparin,Brand,Brand or reference,Lovenox,Enoxaparin Sodium,,675990.25,977.0,390.0
+2023,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen receptor inhibitor,Enzalutamide,Brand,Brand or reference,Xtandi,Enzalutamide,,2601510278.2,191657.0,28658.0
+2023,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Ibrutinib,Brand,Brand or reference,Imbruvica,Ibrutinib,,2371893291.7,152032.0,17100.0
+2023,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Imatinib,Brand,Brand or reference,Gleevec,Imatinib Mesylate,,73272881.26,6815.0,865.0
+2023,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Imatinib,Generic,Generic or biosimilar,Imatinib Mesylate,Imatinib Mesylate,,210892344.62,115830.0,14613.0
+2023,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Immunomodulator,Lenalidomide,Generic,Generic or biosimilar,Lenalidomide,Lenalidomide,,1681292156.6,121779.0,20403.0
+2023,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Immunomodulator,Lenalidomide,Brand,Brand or reference,Revlimid,Lenalidomide,,3859804788.6,216207.0,36967.0
+2023,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,Aromatase inhibitor,Letrozole,Brand,Brand or reference,Femara,Letrozole,,1465126.08,1045.0,209.0
+2023,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,Aromatase inhibitor,Letrozole,Generic,Generic or biosimilar,Letrozole,Letrozole,,26438314.69,800931.0,198661.0
+2023,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anti-nausea,Anti-nausea,5-HT3 antagonist,Ondansetron,Generic,Generic or biosimilar,Ondansetron HCl,Ondansetron HCl,,57500134.04,3910089.0,2094495.0
+2023,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anti-nausea,Anti-nausea,5-HT3 antagonist,Ondansetron,Generic,Generic or biosimilar,Ondansetron ODT,Ondansetron,,70045346.7,4161060.0,2510273.0
+2023,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Lung,EGFR inhibitor,Osimertinib,Brand,Brand or reference,Tagrisso,Osimertinib Mesylate,,1231962204.0,70847.0,9387.0
+2023,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,CDK4/6 inhibitor,Palbociclib,Brand,Brand or reference,Ibrance,Palbociclib,,2020903604.2,128974.0,16015.0
+2023,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Immunomodulator,Pomalidomide,Brand,Brand or reference,Pomalyst,Pomalidomide,,1709288465.2,78733.0,12739.0
+2023,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Factor Xa inhibitor,Rivaroxaban,Brand,Brand or reference,Xarelto,Rivaroxaban,,6309246822.6,6654162.0,1324165.0
+2023,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,JAK inhibitor,Ruxolitinib,Brand,Brand or reference,Jakafi,Ruxolitinib Phosphate,,1940765068.5,116245.0,14041.0
+2023,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BCL-2 inhibitor,Venetoclax,Brand,Brand or reference,Venclexta,Venetoclax,,814653974.96,89336.0,18792.0
+2023,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BCL-2 inhibitor,Venetoclax,Brand,Brand or reference,Venclexta Starting Pack,Venetoclax,,11230452.55,3427.0,3396.0
+2023,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Zanubrutinib,Brand,Brand or reference,Brukinsa,Zanubrutinib,,801426530.79,59762.0,9470.0
+2024,B,Part B (clinic),Injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Proteasome inhibitor,Bortezomib,Generic and brand combined,Combined (one billing code),Bortezomib (J9041),Bortezomib,J9041,13110747.67,192241.0,15004.0
+2024,B,Part B (clinic),Injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Proteasome inhibitor,Bortezomib,Generic and brand combined,Combined (one billing code),Bortezomib (J9049),Bortezomib,J9049,192196.63,4085.0,456.0
+2024,B,Part B (clinic),Infusion or injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD38 antibody,Daratumumab,Reference brand,Brand or reference,Darzalex,Daratumumab,J9145,149876829.3,19505.0,2246.0
+2024,B,Part B (clinic),Infusion or injection,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD38 antibody,Daratumumab,Reference brand,Brand or reference,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,J9144,2530411475.0,270709.0,26517.0
+2024,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Multiple,PD-1 immunotherapy,Nivolumab,Reference brand,Brand or reference,Opdivo,Nivolumab,J9299,1933800338.0,176422.0,26951.0
+2024,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Biosimilar,Generic or biosimilar,Fulphila,Pegfilgrastim-Jmdb,Q5108,105480640.0,59960.0,18091.0
+2024,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Biosimilar,Generic or biosimilar,Fylnetra,Pegfilgrastim-Pbbk,Q5130,19665731.95,8318.0,2428.0
+2024,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Reference brand,Brand or reference,Neulasta,Pegfilgrastim,J2506,92382519.28,120210.0,34572.0
+2024,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Biosimilar,Generic or biosimilar,Nyvepria,Pegfilgrastim-Apgf,Q5122,9511522.38,10928.0,3535.0
+2024,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Biosimilar,Generic or biosimilar,Stimufend,Pegfilgrastim-Fpgk,Q5127,62256489.51,15865.0,4512.0
+2024,B,Part B (clinic),Injection,Supportive care,Supportive care: Growth factor,Growth factor,White blood cell growth factor,Pegfilgrastim,Biosimilar,Generic or biosimilar,Udenyca,Pegfilgrastim-Cbqv,Q5111,91015072.16,52151.0,16032.0
+2024,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Multiple,PD-1 immunotherapy,Pembrolizumab,Reference brand,Brand or reference,Keytruda,Pembrolizumab,J9271,5988521233.0,455858.0,75361.0
+2024,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Biosimilar,Generic or biosimilar,Riabni,Rituximab-Arrx,Q5123,92447259.69,31075.0,8580.0
+2024,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Reference brand,Brand or reference,Rituxan,Rituximab,J9312,436980635.1,65209.0,22261.0
+2024,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Reference brand,Brand or reference,Rituxan Hycela,Rituximab/Hyaluronidase,J9311,49076760.8,9453.0,2622.0
+2024,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Biosimilar,Generic or biosimilar,Ruxience,Rituximab-Pvvr,Q5119,80703615.33,50211.0,15510.0
+2024,B,Part B (clinic),Infusion,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Anti-CD20 antibody,Rituximab,Biosimilar,Generic or biosimilar,Truxima,Rituximab-Abbs,Q5115,126751026.8,46174.0,15052.0
+2024,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Reference brand,Brand or reference,Herceptin,Trastuzumab,J9355,92619459.81,24605.0,2840.0
+2024,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Reference brand,Brand or reference,Herceptin Hylecta,Trastuzumab-Hyaluronidase-Oysk,J9356,26273989.84,6592.0,920.0
+2024,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Herzuma,Trastuzumab-Pkrb,Q5113,7819988.84,3056.0,430.0
+2024,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Kanjinti,Trastuzumab-Anns,Q5117,20532125.76,25008.0,3365.0
+2024,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Ogivri,Trastuzumab-Dkst,Q5114,90770180.71,38452.0,5243.0
+2024,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Ontruzant,Trastuzumab-Dttb,Q5112,18977485.54,12594.0,1844.0
+2024,B,Part B (clinic),Infusion,Solid tumor,Solid tumor,Breast,HER2 antibody,Trastuzumab,Biosimilar,Generic or biosimilar,Trazimera,Trastuzumab-Qyyp,Q5116,18608785.53,28753.0,3915.0
+2024,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,CDK4/6 inhibitor,Abemaciclib,Brand,Brand or reference,Verzenio,Abemaciclib,,1056757309.4,71933.0,11239.0
+2024,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen synthesis inhibitor,Abiraterone,Generic,Generic or biosimilar,Abiraterone Acetate,Abiraterone Acetate,,692896307.56,389368.0,55274.0
+2024,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen synthesis inhibitor,Abiraterone,Brand,Brand or reference,Yonsa,Abiraterone Acetate Submicronized,,15474643.62,1538.0,230.0
+2024,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen synthesis inhibitor,Abiraterone,Brand,Brand or reference,Zytiga,Abiraterone Acetate,,22048927.09,2104.0,315.0
+2024,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Acalabrutinib,Brand,Brand or reference,Calquence,Acalabrutinib,,564130.23,41.0,18.0
+2024,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Acalabrutinib,Brand,Brand or reference,Calquence,Acalabrutinib Maleate,,1701974920.8,122356.0,15056.0
+2024,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Factor Xa inhibitor,Apixaban,Brand,Brand or reference,Eliquis,Apixaban,,20774929225.0,24061332.0,4424796.0
+2024,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Dasatinib,Generic,Generic or biosimilar,Dasatinib,Dasatinib,,50195100.38,5485.0,2385.0
+2024,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Dasatinib,Brand,Brand or reference,Sprycel,Dasatinib,,518330507.46,38789.0,5393.0
+2024,D,Part D (pharmacy),Injection,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Low molecular weight heparin,Enoxaparin,Generic,Generic or biosimilar,Enoxaparin Sodium,Enoxaparin Sodium,,79504047.74,532949.0,282561.0
+2024,D,Part D (pharmacy),Injection,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Low molecular weight heparin,Enoxaparin,Brand,Brand or reference,Lovenox,Enoxaparin Sodium,,576582.16,950.0,392.0
+2024,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Prostate,Androgen receptor inhibitor,Enzalutamide,Brand,Brand or reference,Xtandi,Enzalutamide,,3400769228.6,255669.0,35367.0
+2024,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Ibrutinib,Brand,Brand or reference,Imbruvica,Ibrutinib,,2266252031.7,146416.0,15351.0
+2024,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Imatinib,Brand,Brand or reference,Gleevec,Imatinib Mesylate,,62511154.21,6041.0,746.0
+2024,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,BCR-ABL tyrosine kinase inhibitor,Imatinib,Generic,Generic or biosimilar,Imatinib Mesylate,Imatinib Mesylate,,156909422.99,123463.0,15807.0
+2024,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Immunomodulator,Lenalidomide,Generic,Generic or biosimilar,Lenalidomide,Lenalidomide,,2640854799.8,198067.0,30354.0
+2024,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Immunomodulator,Lenalidomide,Brand,Brand or reference,Revlimid,Lenalidomide,,4179511486.3,239843.0,38868.0
+2024,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,Aromatase inhibitor,Letrozole,Brand,Brand or reference,Femara,Letrozole,,1310720.43,905.0,208.0
+2024,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,Aromatase inhibitor,Letrozole,Generic,Generic or biosimilar,Letrozole,Letrozole,,19192674.67,860689.0,213551.0
+2024,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anti-nausea,Anti-nausea,5-HT3 antagonist,Ondansetron,Generic,Generic or biosimilar,Ondansetron HCl,Ondansetron HCl,,68882898.79,4180305.0,2252504.0
+2024,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anti-nausea,Anti-nausea,5-HT3 antagonist,Ondansetron,Generic,Generic or biosimilar,Ondansetron ODT,Ondansetron,,72932997.33,4929800.0,2945288.0
+2024,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Lung,EGFR inhibitor,Osimertinib,Brand,Brand or reference,Tagrisso,Osimertinib Mesylate,,1627109177.4,96403.0,12370.0
+2024,D,Part D (pharmacy),Oral,Solid tumor,Solid tumor,Breast,CDK4/6 inhibitor,Palbociclib,Brand,Brand or reference,Ibrance,Palbociclib,,2035022061.3,131537.0,15923.0
+2024,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,Immunomodulator,Pomalidomide,Brand,Brand or reference,Pomalyst,Pomalidomide,,2150231814.6,98648.0,14325.0
+2024,D,Part D (pharmacy),Oral,Supportive care,Supportive care: Anticoagulant,Anticoagulant,Factor Xa inhibitor,Rivaroxaban,Brand,Brand or reference,Xarelto,Rivaroxaban,,6232231839.7,6660246.0,1321019.0
+2024,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Myeloid,Myeloid,JAK inhibitor,Ruxolitinib,Brand,Brand or reference,Jakafi,Ruxolitinib Phosphate,,2082741189.3,130891.0,15713.0
+2024,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BCL-2 inhibitor,Venetoclax,Brand,Brand or reference,Venclexta,Venetoclax,,941720712.9,107871.0,21868.0
+2024,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BCL-2 inhibitor,Venetoclax,Brand,Brand or reference,Venclexta Starting Pack,Venetoclax,,14240446.4,4431.0,4389.0
+2024,D,Part D (pharmacy),Oral,Blood cancer,Blood cancer: Lymphoid,Lymphoid,BTK inhibitor,Zanubrutinib,Brand,Brand or reference,Brukinsa,Zanubrutinib,,1724363413.8,130764.0,18031.0
