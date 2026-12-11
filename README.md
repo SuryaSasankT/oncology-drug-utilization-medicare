@@ -21,6 +21,30 @@ How has Medicare spending on cancer drugs and cancer supportive care changed fro
 - `sql/02_analysis.sql` holds the analysis queries (CTEs and window functions): segment trends, 2024 family snapshot with growth rates, product type shift, BTK class share, generic price effect, and supportive care use.
 - `src/run_pipeline.py` runs the SQL, saves every result to `outputs/tables/`, draws charts to `outputs/charts/`, and writes `outputs/report.html`.
 
+## dbt version (`dbt/`)
+The same SQL as a dbt project, run on DuckDB with the `dbt-duckdb` adapter, so it needs no server or account.
+
+```
+models/staging/        stg_cms__spending, stg_ref__product_map, stg_ref__drug_families   (views over data/raw and data/reference)
+models/intermediate/   int_spending_classified   (every product-year row joined to its family and segment)
+models/marts/          mart_segment_trend, mart_family_2024, mart_product_type_shift, mart_btk_class_share,
+                       mart_generic_price_effect, mart_supportive_care, mart_dashboard_spending
+tests/                 every CMS row maps to a family; shares add up to 1; totals reconcile from staging to marts
+macros/                unique_combination (multi-column key test), schema naming
+```
+
+- **`dbt build` runs 11 models and 27 tests, all passing:** 24 column and key tests declared in YAML (not null, unique, accepted values, relationships, multi-column keys) and the 3 SQL tests above.
+- **Same numbers as the original pipeline:** `dbt/check_against_pipeline.py` compares all six marts with `outputs/tables/` cell by cell. All six match.
+- `mart_dashboard_spending` is a tidy product-year table for Tableau or Power BI (see below).
+
+## Dashboard (`dashboards/`)
+`dashboards/DASHBOARD_SPEC.md` is a build guide for a one-page Tableau or Power BI dashboard:
+- a layout sketch and a spec for each of 6 charts plus KPI cards
+- calculated fields written for both tools (Tableau formulas and DAX measures)
+- the values the finished dashboard should show, so you can check it
+
+The data is in `dashboards/data/medicare_oncology_spending.csv`, which opens in Tableau or Power BI. `python dashboards/export_extract.py --hyper` also writes a Tableau `.hyper` extract.
+
 ## Key results (2024 unless noted)
 - The 26 drug families tracked accounted for about $66.6B in gross Medicare spending.
 - Within this drug set, about 70% of cancer treatment spending went through Part D rather than Part B.
@@ -40,6 +64,13 @@ How has Medicare spending on cancer drugs and cancer supportive care changed fro
 pip install duckdb pandas matplotlib
 python src/fetch_cms.py      # optional: refresh data/raw from the CMS API
 python src/run_pipeline.py   # builds outputs/
+
+# dbt version
+pip install dbt-duckdb
+cd dbt && dbt build --profiles-dir . && python check_against_pipeline.py && cd ..
+
+# dashboard extract (after the dbt build)
+python dashboards/export_extract.py --hyper   # --hyper needs: pip install tableauhyperapi
 ```
 
 ## Project layout
@@ -48,14 +79,16 @@ data/raw/            CMS rows used in the analysis
 data/reference/      drug value sets and product map
 sql/                 DuckDB model and analysis queries
 src/                 fetch, pipeline, charts, report
+dbt/                 the same model as a dbt project with tests
+dashboards/          Tableau / Power BI spec and data extract
 outputs/             tables, charts, report.html
 ```
 
 ## Generated files
-Charts and `outputs/report.html` are created by `python src/run_pipeline.py` and are not committed. Summary tables are in `outputs/tables/`.
+Charts and `outputs/report.html` are created by `python src/run_pipeline.py`, and the dbt database and `dbt/target/` by `dbt build`. None of these are committed. Summary tables are in `outputs/tables/`.
 
 ## Credits and references
 - Data: CMS Medicare Part D Spending by Drug and Medicare Part B Spending by Drug (data.cms.gov), public U.S. government datasets.
 - Drug classifications (cancer group, lineage, drug class) were assigned for this project from standard drug labeling categories.
-- Open-source libraries: DuckDB, pandas, Matplotlib.
+- Open-source libraries and tools: DuckDB, pandas, Matplotlib, dbt Core with the dbt-duckdb adapter, Tableau Hyper API.
 - All code, SQL, and text in this repository are original work.

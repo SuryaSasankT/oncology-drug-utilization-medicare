@@ -3,3 +3,10 @@ outputs/report.html
 outputs/*.duckdb
 __pycache__/
 *.pyc
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/*.duckdb
+dbt/.user.yml
+hyperd*.log
+dashboards/data/*.hyper
